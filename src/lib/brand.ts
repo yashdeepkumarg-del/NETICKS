@@ -1,0 +1,17 @@
+export const BRAND = {
+  monogram: "N",
+  productName: "NETICKS",
+  shortName: "NETICKS",
+  tagline: "Every Business. One System.",
+  subtitle: "Intelligent Enterprise Management Platform",
+  website: "www.neticks.in",
+  websiteUrl: "https://www.neticks.in",
+  attribution: "A product by Citrine Technologies",
+  company: "Citrine Technologies",
+  abbr: "NTK",
+  footerText: "NETICKS • Every Business. One System. • A product by Citrine Technologies",
+  portalSubtitle: "Intelligent Enterprise Management Platform",
+  defaultSiteUrl: "https://app.neticks.in",
+  defaultEmail: "admin@neticks.in",
+  commandHint: "Search menus, submenus, invoices, customers, items...",
+} as const;
